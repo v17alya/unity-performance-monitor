@@ -1,0 +1,21 @@
+{
+  "name": "Gamenator.Performance.Fps.Tests",
+  "rootNamespace": "Gamenator.Performance.Fps.Tests",
+  "references": [
+    "Gamenator.Performance.Fps.Core"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}
